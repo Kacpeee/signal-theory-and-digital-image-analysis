@@ -104,8 +104,17 @@ The commit history on `main` follows the course lab by lab
 
 ---
 
+## Requirements
+
+MATLAB with the **Signal Processing Toolbox** and the **Image Processing
+Toolbox**. The newest functions used are `fitgeotform2d` (R2022b and later) in
+the first image lab, and the `Circularity` / `MaxFeretDiameter` properties of
+`regionprops` (R2019a and later), which the shape and coin labs rely on.
+
 ## Notes
 
+* All the MATLAB code here is my own coursework, written during the labs and
+  while preparing for the midterms.
 * The scripts are exercise solutions, not a library: they are meant to be read
   and re-run cell by cell, and several of them keep alternative attempts and
   commented-out variants, because that is how the problems were solved.
