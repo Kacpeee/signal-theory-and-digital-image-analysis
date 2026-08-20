@@ -1,0 +1,11 @@
+* text=auto eol=lf
+*.m text
+*.md text
+*.txt text
+*.dat text
+
+*.png binary
+*.jpg binary
+*.mp3 binary
+*.pdf binary
+*.fig binary
